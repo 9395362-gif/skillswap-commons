@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "tool_library",
+      "front_man": "tool_librarian",
+      "aliases": [
+        "tool_library",
+        "tool_librarian"
+      ],
+      "url": "tool_library"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

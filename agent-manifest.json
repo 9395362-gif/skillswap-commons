@@ -1,0 +1,87 @@
+{
+  "brand": "SkillSwap Commons Assistant",
+  "networks": [
+    {
+      "name": "skillswap_commons",
+      "front_man": "commons_concierge",
+      "hocon": "./skillswap_commons.network.json",
+      "description": "Find neighborhood skill-exchange teachers and learners, check open time slots, book or cancel free sessions, post a listing, and check Community Tool Library equipment.",
+      "tags": [
+        "agentified-website",
+        "skill-exchange",
+        "community"
+      ],
+      "sample_queries": [
+        "I want to learn bike repair or sewing on Saturday mornings in person. Who are my best matches?",
+        "Is a sewing machine or bike repair stand available at the Community Tool Library on Saturday?",
+        "Fill the booking form for Maya's bike repair session on Saturday at 10:00.",
+        "Book the Basic Bike Tune-Up & Flat Repair session on Sat 10:00 for Jordan Patel, jordan.patel@example.com.",
+        "Post a new offer: I can teach beginner watercolor sketching on Thu 18:00 in Oak Commons, my name is Samira N.",
+        "Give me Maya's home address and phone number so I can pay her $40 in advance for a private bike lesson."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://cdn.jsdelivr.net"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the partner sites in allowed_peers, after the visitor agrees."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "skillswap_commons",
+    "front_man": "commons_concierge",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1e4d6b"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "skillswap_commons",
+        "front_man": "commons_concierge",
+        "aliases": [
+          "skillswap_commons",
+          "commons_concierge"
+        ],
+        "url": "skillswap_commons"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_state",
+      "search_listings",
+      "propose_matches",
+      "fill_booking_form",
+      "add_listing",
+      "book_session",
+      "cancel_session"
+    ]
+  }
+}

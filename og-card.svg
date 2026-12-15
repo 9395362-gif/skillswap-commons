@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="SkillSwap Commons — Neighborhood Skill Exchange and multi-agent architecture preview">
+  <defs>
+    <radialGradient id="glow-blue" cx="90%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#1e4d6b" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#1e4d6b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="8%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#8f4f05" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8f4f05" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1a2630" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1200" height="630" fill="#f8f5ef"/>
+  <rect width="1200" height="630" fill="url(#glow-blue)"/>
+  <rect width="1200" height="630" fill="url(#glow-amber)"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#1e4d6b"/>
+
+  <!-- Brand header -->
+  <g transform="translate(64,68)">
+    <rect width="46" height="46" rx="11" fill="#1e4d6b"/>
+    <path d="M11 17h18l-4-4 2.4-2.4L36 19l-8.6 8.4-2.4-2.4 4-4H11v-4Z" fill="#f5efe6"/>
+    <path d="M35 29H17l4 4-2.4 2.4L10 27l8.6-8.4 2.4 2.4-4 4h18v4Z" fill="#f0a830"/>
+    <text x="62" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="27" font-weight="800" fill="#1e4d6b">SkillSwap Commons</text>
+  </g>
+
+  <!-- Eyebrow -->
+  <text x="64" y="160" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" letter-spacing="1.6" fill="#8f4f05">WORLDWIDE AGENTIC WEB · MVP PROFILE 0.3</text>
+
+  <!-- Main display headline -->
+  <text x="64" y="228" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="56" font-weight="700" fill="#1a2630">Teach what you know.</text>
+  <text x="64" y="294" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="56" font-weight="700" fill="#1a2630">Learn right down the block.</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="23" fill="#43535e">Free neighborhood skill swaps with a 3-agent browser</text>
+  <text x="64" y="384" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="23" fill="#43535e">network, deterministic matching, confirmation dialogs, and</text>
+  <text x="64" y="416" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="23" fill="#43535e">cross-origin Community Tool Library composition.</text>
+
+  <!-- Feature pills -->
+  <g transform="translate(64,532)">
+    <rect width="234" height="44" rx="22" fill="#ffffff" stroke="#cfc8b9" stroke-width="1.5"/>
+    <text x="117" y="28" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#1e4d6b">3 Local Agents + Partner</text>
+
+    <rect x="248" y="0" width="174" height="44" rx="22" fill="#e2f2eb" stroke="#9acbb6" stroke-width="1.5"/>
+    <text x="335" y="28" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#15533c">BYOK · Zero Fees</text>
+
+    <rect x="436" y="0" width="196" height="44" rx="22" fill="#ffffff" stroke="#cfc8b9" stroke-width="1.5"/>
+    <text x="534" y="28" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#1e4d6b">Works Without Key</text>
+  </g>
+
+  <!-- Right-side architecture panel -->
+  <g transform="translate(756,96)" filter="url(#card-shadow)">
+    <rect width="376" height="450" rx="24" fill="#ffffff" stroke="#cfc8b9" stroke-width="1.8"/>
+
+    <!-- Dashed connectors -->
+    <line x1="188" y1="120" x2="104" y2="196" stroke="#1e4d6b" stroke-width="2.6" stroke-dasharray="6 6"/>
+    <line x1="188" y1="120" x2="272" y2="196" stroke="#1e4d6b" stroke-width="2.6" stroke-dasharray="6 6"/>
+    <line x1="188" y1="120" x2="188" y2="338" stroke="#1b5e4a" stroke-width="2.6" stroke-dasharray="6 6"/>
+
+    <!-- Front agent -->
+    <rect x="54" y="34" width="268" height="86" rx="16" fill="#1e4d6b"/>
+    <text x="188" y="65" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2" fill="#f7c86a">FRONT AGENT</text>
+    <text x="188" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#ffffff">commons_concierge</text>
+
+    <!-- Matcher node -->
+    <rect x="22" y="196" width="156" height="80" rx="14" fill="#e2f2eb" stroke="#15533c" stroke-width="1.8"/>
+    <text x="100" y="229" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#15533c">matcher</text>
+    <text x="100" y="254" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#15533c">search · score 0–100</text>
+
+    <!-- Scheduler node -->
+    <rect x="198" y="196" width="156" height="80" rx="14" fill="#fdf0db" stroke="#8f4f05" stroke-width="1.8"/>
+    <text x="276" y="229" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#7d4206">scheduler</text>
+    <text x="276" y="254" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#7d4206">book · cancel dialog</text>
+
+    <!-- Consent card pill -->
+    <rect x="88" y="298" width="200" height="30" rx="15" fill="#fffbeb" stroke="#8f4f05" stroke-width="1.6"/>
+    <text x="188" y="318" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="800" letter-spacing="0.6" fill="#7d4206">VISITOR CONSENT CARD</text>
+
+    <!-- Partner node -->
+    <rect x="34" y="346" width="308" height="80" rx="16" fill="#1b5e4a"/>
+    <text x="188" y="375" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="800" letter-spacing="0.9" fill="#f7c86a">CROSS-ORIGIN PARTNER · BRIDGE READS</text>
+    <text x="188" y="405" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Community Tool Library</text>
+  </g>
+</svg>

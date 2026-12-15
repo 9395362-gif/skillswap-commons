@@ -1,0 +1,36 @@
+# SkillSwap Commons
+
+> A free, static, browser-native open agentic website for neighborhood skill exchanges (bike repair, sourdough baking, Mandarin conversation, Excel, guitar, sewing, photography, home plumbing, and more), built for the Worldwide Agentic Web MVP Specification (Profile 0.3). Works directly in the browser with or without a BYOK LLM key, and composes across origins with the Community Tool Library partner agentic website after visitor consent.
+
+## Site & Agent Network Discovery
+
+- [SkillSwap Commons Home](https://9395362-gif.github.io/skillswap-commons/): Browse 18 synthetic demo listings (12 offers + 6 requests), run deterministic teacher matching, book or cancel free 60-minute sessions, post new listings, and run the live 8-check conformance self-check.
+- [Main Network URL](https://9395362-gif.github.io/skillswap-commons/skillswap_commons): Portable Neuro SAN 3-agent network (`commons_concierge`, `matcher`, `scheduler`), static BYOK (`direct_byok: true`, `mock: false`).
+- [Agent Manifest](https://9395362-gif.github.io/skillswap-commons/agent-manifest.json): Declares `skillswap_commons`, front agent `commons_concierge`, 7 `website_*` site actions, `peer_policy.mode: "closed"`, and `allowed_peers: ["https://cdn.jsdelivr.net"]`.
+- [Compiled Network JSON](https://9395362-gif.github.io/skillswap-commons/skillswap_commons.network.json): Data-only resolved network built from `skillswap_commons.hocon` with CRUSE v1 and no demo mode.
+- [Peer-Link Map](https://9395362-gif.github.io/skillswap-commons/links.json): Version 1 link map for `skillswap_commons`.
+- [Well-Known Discovery (nsdeploy)](https://9395362-gif.github.io/skillswap-commons/.well-known/nsdeploy.json): `nsdeploy-link/v1` export descriptor (preserved on GitHub Pages via root `.nojekyll`).
+- [Well-Known Agent Descriptor](https://9395362-gif.github.io/skillswap-commons/.well-known/nsdeploy-agent.json): Agent-level discovery metadata.
+- [Agent MCP Descriptor](https://9395362-gif.github.io/skillswap-commons/agent-mcp.json): Static bundle descriptor noting `available: false` (no server facade).
+- [Shared Read Action Bridge Manifest](https://9395362-gif.github.io/skillswap-commons/bridge/agent-manifest.json): Exposes public read actions only (`get_state`, `search_listings`, `propose_matches`) with `callerOrigins: ["*"]` and zero access to personal `localStorage` sessions.
+
+## Multi-Agent Graph & Site Actions
+
+- `commons_concierge` (front agent): Reads public state and guidelines (`website_get_state`), posts listings (`website_add_listing`, `write`), delegates to `matcher` and `scheduler`, and queries the Community Tool Library partner after visitor consent.
+- `matcher` (read-only specialist): Filters listings (`website_search_listings`) and runs the shared deterministic 0–100 teacher scorer (`website_propose_matches`).
+- `scheduler` (safety boundary): Owns `website_fill_booking_form` (`write`) and irreversible actions `website_book_session` and `website_cancel_session` (each guarded by read-only pre-checks and explicit visitor confirmation dialogs).
+
+## Partner Agentic Website: Community Tool Library
+
+- [Community Tool Library Page](https://9395362-gif.github.io/skillswap-commons/tool-library/): Standalone catalog of 12 free loaner tool kits (bike stand, sewing machine, projector, Dutch oven, guitar, plumbing kit, etc.) with weekly copy schedules and a 5-check conformance self-check.
+- [Partner Network URL (Cross-Origin via jsDelivr)](https://cdn.jsdelivr.net/gh/9395362-gif/skillswap-commons@main/tool-library/tool_library): Exact partner network referenced by `commons_concierge` under `link_labels: "Community Tool Library"`.
+- [Partner Agent Manifest (jsDelivr)](https://cdn.jsdelivr.net/gh/9395362-gif/skillswap-commons@main/tool-library/agent-manifest.json): Declares `tool_library`, front agent `tool_librarian`, closed peer policy, and 3 read-only tools (`get_library_state`, `search_tools`, `check_availability`).
+- [Partner Network JSON (jsDelivr)](https://cdn.jsdelivr.net/gh/9395362-gif/skillswap-commons@main/tool-library/tool_library.network.json): Data-only resolved partner network.
+- [Partner Shared Bridge Manifest (jsDelivr)](https://cdn.jsdelivr.net/gh/9395362-gif/skillswap-commons@main/tool-library/bridge/agent-manifest.json): Read-only public catalog bridge (`callerOrigins: ["*"]`); no online reservations, deposits, or borrower records.
+
+## Boundaries & Privacy
+
+- All sessions and equipment loans are $0 (free). Neither site processes payments, collects deposits, verifies identities, or shares private home addresses, personal emails, or phone numbers.
+- Partner requests from `commons_concierge` are capped under 140 characters and contain equipment and day details only—never visitor names, emails, phone numbers, or session codes.
+- All inference runs client-side with the visitor's own LLM provider key (BYOK); partner networks run locally on the visitor's active router/key without ever sending the API key to the partner origin.
+- All seeded listings and tool schedules are synthetic demo data; bookings and user-added listings persist only in local browser `localStorage`.

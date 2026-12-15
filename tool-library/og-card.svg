@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Community Tool Library — Partner agentic website and shared read-only action bridge preview">
+  <defs>
+    <radialGradient id="glow-pine" cx="90%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#1b5e4a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1b5e4a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-warm" cx="8%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#8f4f05" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8f4f05" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="panel-shadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1b2420" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1200" height="630" fill="#f8f6f0"/>
+  <rect width="1200" height="630" fill="url(#glow-pine)"/>
+  <rect width="1200" height="630" fill="url(#glow-warm)"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#1b5e4a"/>
+
+  <!-- Brand header -->
+  <g transform="translate(64,68)">
+    <rect width="46" height="46" rx="11" fill="#1b5e4a"/>
+    <rect x="9" y="10" width="10" height="26" rx="2.2" fill="#f3efe4"/>
+    <rect x="12" y="14.5" width="4" height="2.2" rx="0.8" fill="#1b5e4a"/>
+    <rect x="12" y="19.5" width="4" height="2.2" rx="0.8" fill="#1b5e4a"/>
+    <path d="M32 11.5a6.8 6.8 0 0 0-6.2 9.7l-5.2 5.2a2.9 2.9 0 1 0 4 4l5.2-5.2A6.8 6.8 0 1 0 32 11.5Zm0 3.7a3.1 3.1 0 0 1 1.2.2l-2.8 2.8 1.7 1.7 2.8-2.8a3.1 3.1 0 1 1-2.9-1.9Z" fill="#f4b942"/>
+    <text x="62" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="27" font-weight="800" fill="#1b5e4a">Community Tool Library</text>
+  </g>
+
+  <!-- Eyebrow -->
+  <text x="64" y="160" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" letter-spacing="1.6" fill="#8f4f05">PARTNER AGENTIC WEBSITE · SHARED READ BRIDGE</text>
+
+  <!-- Main display headline -->
+  <text x="64" y="226" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="52" font-weight="700" fill="#1b2420">Free neighborhood tools for</text>
+  <text x="64" y="286" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="52" font-weight="700" fill="#1b2420">your next project or skill</text>
+  <text x="64" y="346" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="52" font-weight="700" fill="#1b2420">swap.</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22.5" fill="#44544d">12 loaner kits with live day-by-day availability, $0 deposits, and</text>
+  <text x="64" y="432" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22.5" fill="#44544d">a browser-native Tool Librarian agent callable across origins by</text>
+  <text x="64" y="464" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22.5" fill="#44544d">SkillSwap Commons.</text>
+
+  <!-- Feature pills -->
+  <g transform="translate(64,536)">
+    <rect width="176" height="42" rx="21" fill="#ffffff" stroke="#cfc9b8" stroke-width="1.5"/>
+    <text x="88" y="27" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#1b5e4a">12 Loaner Tool Kits</text>
+
+    <rect x="190" y="0" width="232" height="42" rx="21" fill="#fdf0db" stroke="#e4c38c" stroke-width="1.5"/>
+    <text x="306" y="27" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#7d4206">$0 Deposit · 3–7 Day Loans</text>
+
+    <rect x="436" y="0" width="212" height="42" rx="21" fill="#ffffff" stroke="#cfc9b8" stroke-width="1.5"/>
+    <text x="542" y="27" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#1b5e4a">3 Shared Bridge Reads</text>
+  </g>
+
+  <!-- Right-side architecture panel -->
+  <g transform="translate(756,96)" filter="url(#panel-shadow)">
+    <rect width="376" height="450" rx="24" fill="#ffffff" stroke="#cfc9b8" stroke-width="1.8"/>
+
+    <!-- Front agent card -->
+    <rect x="28" y="32" width="320" height="90" rx="16" fill="#1b5e4a"/>
+    <text x="188" y="63" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2" fill="#f7c86a">PARTNER FRONT AGENT</text>
+    <text x="188" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#ffffff">tool_librarian</text>
+
+    <!-- Bridge read 1 -->
+    <rect x="28" y="148" width="320" height="68" rx="13" fill="#e3f5ec" stroke="#14532d" stroke-width="1.6"/>
+    <text x="48" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#14532d">website_get_library_state</text>
+    <text x="48" y="201" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#1b5e4a">read · bridge · hours, address &amp; catalog</text>
+
+    <!-- Bridge read 2 -->
+    <rect x="28" y="232" width="320" height="68" rx="13" fill="#e3f5ec" stroke="#14532d" stroke-width="1.6"/>
+    <text x="48" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#14532d">website_search_tools</text>
+    <text x="48" y="285" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#1b5e4a">read · bridge · filter by keyword, category, day</text>
+
+    <!-- Bridge read 3 -->
+    <rect x="28" y="316" width="320" height="68" rx="13" fill="#e3f5ec" stroke="#14532d" stroke-width="1.6"/>
+    <text x="48" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#14532d">website_check_availability</text>
+    <text x="48" y="369" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#1b5e4a">read · bridge · weekly free copy counts</text>
+
+    <!-- Footer caption -->
+    <text x="188" y="422" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#44544d">Maple Street Tool Shed · MVP Profile 0.3</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "skillswap_commons",
+      "front_man": "commons_concierge",
+      "aliases": [
+        "skillswap_commons",
+        "commons_concierge"
+      ],
+      "url": "skillswap_commons"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

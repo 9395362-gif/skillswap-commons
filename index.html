@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillSwap Commons — Neighborhood Skill Exchange</title>
+  <meta name="description" content="Trade practical skills with your neighbors for free. Browse 18 demo offers and requests, rank teacher matches, book sessions with confirmation dialogs, and check Community Tool Library gear via a browser-native multi-agent network.">
+  <meta name="theme-color" content="#1e4d6b">
+  <link rel="canonical" href="https://9395362-gif.github.io/skillswap-commons/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SkillSwap Commons">
+  <meta property="og:title" content="SkillSwap Commons — Neighborhood Skill Exchange">
+  <meta property="og:description" content="Free neighborhood skill swaps powered by a 3-agent Neuro SAN browser network, deterministic matching, confirmation dialogs, and cross-origin Community Tool Library composition.">
+  <meta property="og:url" content="https://9395362-gif.github.io/skillswap-commons/">
+  <meta property="og:image" content="https://9395362-gif.github.io/skillswap-commons/og-card.svg">
+  <meta property="og:image:type" content="image/svg+xml">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SkillSwap Commons neighborhood skill exchange and multi-agent architecture preview">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SkillSwap Commons — Neighborhood Skill Exchange">
+  <meta name="twitter:description" content="Free neighborhood skill swaps with a browser-native multi-agent assistant and cross-origin Community Tool Library partner.">
+  <meta name="twitter:image" content="https://9395362-gif.github.io/skillswap-commons/og-card.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="demo-banner" id="commons-demo-note">Demo site: The 12 seeded offers and 6 learning requests below are synthetic neighborhood demo data. Sessions and added listings save only to this browser's localStorage—no emails are sent and no money is collected.</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <img src="favicon.svg" alt="" width="34" height="34">
+        <span>SkillSwap Commons</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#how-it-works">How it works</a>
+        <a href="#listings">Listings</a>
+        <a href="#match">Find my match</a>
+        <a href="#book">Book &amp; sessions</a>
+        <a href="#add-offer">Add offer</a>
+        <a href="#assistant">Assistant</a>
+        <a href="#agent-network">Agent network</a>
+        <a id="commons-tool-library-link" class="nav-partner" href="tool-library/index.html">Tool Library ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Open Neighborhood Exchange · Zero Fees · Works With or Without an AI Key</p>
+          <h1 id="hero-heading">Teach what you know. Learn what you need. Right down the block.</h1>
+          <p class="lead">SkillSwap Commons connects neighbors for free 60-minute skill sessions—from bike repair and sourdough baking to Mandarin conversation, Excel, guitar, and home plumbing. Browse and book directly on this page, or let our multi-agent browser assistant match you and check gear at the Community Tool Library.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#match">Find my match</a>
+            <a class="btn-secondary" href="#listings">Browse 18 listings</a>
+            <a class="btn-ghost" href="#assistant">AI assistant</a>
+            <a class="btn-ghost" href="#agent-network">Agent network</a>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Overview of SkillSwap Commons multi-agent exchange">
+          <div class="hero-visual-bar">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Open Agentic Web · MVP Profile 0.3</span>
+          </div>
+          <svg class="hero-svg" viewBox="0 0 420 302" role="img" aria-label="Diagram of neighborhood skills connected through commons_concierge, matcher, scheduler, and a consent-gated bridge to the Community Tool Library">
+            <defs>
+              <pattern id="commons-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1.1" fill="#d7d1c4"/>
+              </pattern>
+            </defs>
+            <rect x="0" y="0" width="420" height="302" rx="14" fill="#fbf9f4"/>
+            <rect x="0" y="0" width="420" height="302" rx="14" fill="url(#commons-dots)" opacity="0.55"/>
+
+            <!-- Skill category emblems along top arc -->
+            <g stroke="#cfc8b9" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+              <path d="M72 54 Q140 84 210 88"/>
+              <path d="M164 42 Q188 70 210 88"/>
+              <path d="M256 42 Q232 70 210 88"/>
+              <path d="M348 54 Q280 84 210 88"/>
+            </g>
+
+            <!-- Bike wheel chip -->
+            <g transform="translate(26,18)">
+              <rect width="92" height="36" rx="18" fill="#ffffff" stroke="#cfc8b9" stroke-width="1.4"/>
+              <circle cx="20" cy="18" r="8" fill="none" stroke="#1e4d6b" stroke-width="1.8"/>
+              <circle cx="20" cy="18" r="2" fill="#1e4d6b"/>
+              <path d="M20 10v16M12 18h16" stroke="#1e4d6b" stroke-width="1.1"/>
+              <text x="35" y="22" font-size="11.5" font-weight="700" fill="#1a2630" font-family="system-ui,sans-serif">Cycling</text>
+            </g>
+
+            <!-- Baking chip -->
+            <g transform="translate(124,10)">
+              <rect width="84" height="36" rx="18" fill="#ffffff" stroke="#cfc8b9" stroke-width="1.4"/>
+              <path d="M13 22c0-6 4.5-10 10-10s10 4 10 10H13Z" fill="#fdf0db" stroke="#8f4f05" stroke-width="1.7"/>
+              <path d="M19 14l2 5M24 14l2 5" stroke="#8f4f05" stroke-width="1.3" stroke-linecap="round"/>
+              <text x="38" y="22" font-size="11.5" font-weight="700" fill="#1a2630" font-family="system-ui,sans-serif">Baking</text>
+            </g>
+
+            <!-- Crafts chip -->
+            <g transform="translate(216,10)">
+              <rect width="84" height="36" rx="18" fill="#ffffff" stroke="#cfc8b9" stroke-width="1.4"/>
+              <circle cx="20" cy="18" r="7.5" fill="#e2f2eb" stroke="#15533c" stroke-width="1.6"/>
+              <path d="M16 21l8-6" stroke="#15533c" stroke-width="1.6" stroke-linecap="round"/>
+              <circle cx="23.5" cy="15" r="1.4" fill="#15533c"/>
+              <text x="34" y="22" font-size="11.5" font-weight="700" fill="#1a2630" font-family="system-ui,sans-serif">Sewing</text>
+            </g>
+
+            <!-- Languages / Music chip -->
+            <g transform="translate(306,18)">
+              <rect width="88" height="36" rx="18" fill="#ffffff" stroke="#cfc8b9" stroke-width="1.4"/>
+              <path d="M17 24a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm3-3V12l7-1.8v8.8" fill="none" stroke="#1e4d6b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="24" cy="21" r="2.6" fill="#1e4d6b"/>
+              <text x="34" y="22" font-size="11.5" font-weight="700" fill="#1a2630" font-family="system-ui,sans-serif">Music+</text>
+            </g>
+
+            <!-- Connectors between agents -->
+            <line x1="164" y1="124" x2="102" y2="150" stroke="#1e4d6b" stroke-width="2" stroke-dasharray="5 4"/>
+            <line x1="256" y1="124" x2="318" y2="150" stroke="#1e4d6b" stroke-width="2" stroke-dasharray="5 4"/>
+            <line x1="210" y1="126" x2="210" y2="242" stroke="#1b5e4a" stroke-width="2.2" stroke-dasharray="5 4"/>
+
+            <!-- Front Agent hub -->
+            <rect x="108" y="72" width="204" height="54" rx="13" fill="#1e4d6b"/>
+            <text x="210" y="92" text-anchor="middle" fill="#f7c86a" font-size="10" font-weight="800" letter-spacing="0.08em" font-family="system-ui,sans-serif">FRONT AGENT</text>
+            <text x="210" y="112" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800" font-family="ui-monospace,SFMono-Regular,monospace">commons_concierge</text>
+
+            <!-- Matcher node -->
+            <rect x="20" y="150" width="152" height="46" rx="11" fill="#e2f2eb" stroke="#15533c" stroke-width="1.5"/>
+            <text x="96" y="170" text-anchor="middle" fill="#15533c" font-size="13" font-weight="800" font-family="ui-monospace,SFMono-Regular,monospace">matcher</text>
+            <text x="96" y="186" text-anchor="middle" fill="#15533c" font-size="10.2" font-weight="600" font-family="system-ui,sans-serif">read · deterministic rank</text>
+
+            <!-- Scheduler node -->
+            <rect x="248" y="150" width="152" height="46" rx="11" fill="#fdf0db" stroke="#8f4f05" stroke-width="1.5"/>
+            <text x="324" y="170" text-anchor="middle" fill="#7d4206" font-size="13" font-weight="800" font-family="ui-monospace,SFMono-Regular,monospace">scheduler</text>
+            <text x="324" y="186" text-anchor="middle" fill="#7d4206" font-size="10.2" font-weight="600" font-family="system-ui,sans-serif">dialog · book &amp; cancel</text>
+
+            <!-- Consent pill positioned cleanly between specialists and partner -->
+            <rect x="142" y="208" width="136" height="22" rx="11" fill="#fffbeb" stroke="#8f4f05" stroke-width="1.4"/>
+            <text x="210" y="223" text-anchor="middle" fill="#7d4206" font-size="9.8" font-weight="800" letter-spacing="0.04em" font-family="system-ui,sans-serif">VISITOR CONSENT CARD</text>
+
+            <!-- Partner Tool Library node -->
+            <rect x="56" y="242" width="308" height="48" rx="13" fill="#1b5e4a"/>
+            <text x="210" y="261" text-anchor="middle" fill="#f7c86a" font-size="9.5" font-weight="800" letter-spacing="0.06em" font-family="system-ui,sans-serif">CROSS-ORIGIN PARTNER · BRIDGE READS</text>
+            <text x="210" y="278" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="800" font-family="system-ui,sans-serif">Community Tool Library (tool_librarian)</text>
+          </svg>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>18</strong>
+              <span>Demo listings</span>
+            </div>
+            <div class="metric-item">
+              <strong>3 + 1</strong>
+              <span>Browser agents</span>
+            </div>
+            <div class="metric-item">
+              <strong>$0</strong>
+              <span>Always free</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section" aria-labelledby="how-heading">
+      <h2 id="how-heading">How SkillSwap Commons works</h2>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-num">1</span>
+          <h3>Browse or match</h3>
+          <p>Filter neighbor teaching offers and learning requests by category, level, or day, or run the deterministic match finder to rank teachers for your schedule.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">2</span>
+          <h3>Reserve an open slot</h3>
+          <p>Book a free 60-minute slot right on the page or through the assistant. Double-booking the same slot is automatically blocked, and you confirm every booking first.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">3</span>
+          <h3>Borrow gear &amp; swap</h3>
+          <p>Need a sewing machine, bike stand, or projector? Our assistant can ask the partner Community Tool Library agent (with your consent) before you head out.</p>
+        </article>
+      </div>
+
+      <div class="facts-strip">
+        <div class="fact-box">
+          <h3>Community guidelines</h3>
+          <p id="commons-guidelines">All sessions on SkillSwap Commons are 100% free skill swaps—no paid lessons, tips, or deposits. Public listings use display names and neighborhood zones only; never ask for or share private home addresses or personal phone numbers here.</p>
+        </div>
+        <div class="fact-box">
+          <h3>Public meeting spots</h3>
+          <p id="commons-location">In-person swaps meet at Maple Courtyard Bench (Maple District), River Bend Library Annex, Oak Commons Gazebo, or Cedar Park Pavilion. Online sessions use the video link arranged at check-in.</p>
+        </div>
+        <div class="fact-box">
+          <h3>Organizer desk &amp; tool partner</h3>
+          <p id="commons-contact">Questions or accessibility notes: Commons volunteer desk at Maple Branch Library, Sat 09:00–13:00, desk phone (555) 019-4410. Equipment loans are handled separately by our partner Community Tool Library.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="listings" class="section" aria-labelledby="listings-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="listings-heading">Neighborhood listings</h2>
+          <p class="muted">12 seeded teaching offers and 6 learning requests (demo data), plus any listings you add in this browser.</p>
+        </div>
+        <p id="listings-count" class="count-pill" role="status">18 of 18 listings</p>
+      </div>
+
+      <form id="listings-filter-form" class="filter-bar">
+        <div class="field field-search">
+          <label for="filter-query">Search skills or teachers</label>
+          <input id="filter-query" name="query" type="search" placeholder="e.g. bike, sourdough, Mandarin, sewing">
+        </div>
+        <div class="field">
+          <label for="filter-kind">Type</label>
+          <select id="filter-kind" name="kind"></select>
+        </div>
+        <div class="field">
+          <label for="filter-category">Category</label>
+          <select id="filter-category" name="category"></select>
+        </div>
+        <div class="field">
+          <label for="filter-level">Level</label>
+          <select id="filter-level" name="level"></select>
+        </div>
+        <div class="field">
+          <label for="filter-day">Day</label>
+          <select id="filter-day" name="day"></select>
+        </div>
+        <div class="filter-actions">
+          <button type="submit" class="btn-primary">Filter</button>
+          <button type="button" id="filter-reset" class="btn-secondary">Reset</button>
+        </div>
+      </form>
+
+      <div id="listings-grid" class="listings-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="match" class="section" aria-labelledby="match-heading">
+      <h2 id="match-heading">Find my match</h2>
+      <p class="muted">Tell us what you want to learn and when you are free. Runs the same deterministic match scorer that our Matcher agent calls.</p>
+      <div class="split-layout">
+        <form id="match-form" class="panel-card">
+          <div class="field">
+            <label for="match-skill">Skill you want to learn</label>
+            <input id="match-skill" name="skill" type="text" maxlength="80" placeholder="e.g. bike repair, sewing, Mandarin, Excel" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="match-level">Your level</label>
+              <select id="match-level" name="level"></select>
+            </div>
+            <div class="field">
+              <label for="match-format">Preferred format</label>
+              <select id="match-format" name="format"></select>
+            </div>
+          </div>
+          <fieldset class="days-fieldset">
+            <legend>Preferred days (optional)</legend>
+            <div id="match-days" class="days-checkboxes"></div>
+          </fieldset>
+          <p id="match-error" class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn-primary">Score &amp; rank matches</button>
+        </form>
+
+        <div id="match-results" class="panel-card results-panel" aria-live="polite">
+          <p class="muted">Enter a skill on the left to see ranked neighborhood teachers with match scores, reasons, open time slots, and suggested library tools.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="section" aria-labelledby="book-heading">
+      <h2 id="book-heading">Book a session &amp; My sessions</h2>
+      <p class="muted">Reserve any open teaching slot for free. Sessions save to your browser's localStorage and prevent double-booking the same slot.</p>
+      <div class="split-layout">
+        <form id="booking-form" class="panel-card">
+          <h3>Reserve an open slot</h3>
+          <div class="field">
+            <label for="book-listing">Teaching offer</label>
+            <select id="book-listing" name="listingId"></select>
+          </div>
+          <div class="field">
+            <label for="book-slot">Day &amp; time slot</label>
+            <select id="book-slot" name="slot"></select>
+          </div>
+          <div class="field">
+            <label for="book-name">Your name</label>
+            <input id="book-name" name="learnerName" type="text" maxlength="80" placeholder="e.g. Jordan Patel" required>
+          </div>
+          <div class="field">
+            <label for="book-contact">Contact (email or neighborhood @handle)</label>
+            <input id="book-contact" name="contact" type="text" maxlength="120" placeholder="e.g. jordan@example.com or @jordan_maple" required>
+          </div>
+          <div class="field">
+            <label for="book-notes">What you'd like to practice (optional)</label>
+            <textarea id="book-notes" name="notes" rows="2" maxlength="300" placeholder="e.g. Fixing a rear flat and adjusting rim brakes"></textarea>
+          </div>
+          <p id="booking-error" class="form-error" role="alert" hidden></p>
+          <p id="booking-status" class="form-status" role="status" tabindex="-1" hidden></p>
+          <button type="submit" class="btn-primary">Book free session</button>
+        </form>
+
+        <div class="panel-card">
+          <div class="panel-head">
+            <h3>My sessions</h3>
+            <span id="sessions-count" class="count-pill">0 active sessions</span>
+          </div>
+          <p id="sessions-error" class="form-error" role="alert" hidden></p>
+          <p id="sessions-status" class="form-status" role="status" tabindex="-1" hidden></p>
+          <div id="my-sessions-list" class="sessions-list" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="add-offer" class="section" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add your offer or learning request</h2>
+      <p class="muted">Share a skill you can teach or post something you want to learn. Your listing saves locally in this browser and appears in the grid immediately.</p>
+      <form id="add-listing-form" class="panel-card add-grid">
+        <div class="field">
+          <label for="add-kind">Listing type</label>
+          <select id="add-kind" name="kind"></select>
+        </div>
+        <div class="field span-2">
+          <label for="add-title">Skill title</label>
+          <input id="add-title" name="title" type="text" maxlength="80" placeholder="e.g. Beginner Watercolor Sketching" required>
+        </div>
+        <div class="field">
+          <label for="add-category">Category</label>
+          <select id="add-category" name="category"></select>
+        </div>
+        <div class="field">
+          <label for="add-level">Level</label>
+          <select id="add-level" name="level"></select>
+        </div>
+        <div class="field">
+          <label for="add-format">Format</label>
+          <select id="add-format" name="format"></select>
+        </div>
+        <div class="field">
+          <label for="add-host">Your public display name</label>
+          <input id="add-host" name="hostName" type="text" maxlength="50" placeholder="e.g. Samira N." required>
+        </div>
+        <div class="field">
+          <label for="add-neighborhood">Neighborhood or Online</label>
+          <input id="add-neighborhood" name="neighborhood" type="text" maxlength="60" placeholder="e.g. Oak Commons" required>
+        </div>
+        <div class="field">
+          <label for="add-slots">Slots (comma-separated, e.g. Thu 18:00, Sat 10:30)</label>
+          <input id="add-slots" name="slots" type="text" maxlength="120" placeholder="Thu 18:00, Sat 10:30" required>
+        </div>
+        <div class="field span-2">
+          <label for="add-description">What neighbors will cover (10–300 chars)</label>
+          <textarea id="add-description" name="description" rows="2" maxlength="300" placeholder="Describe what you will teach or want to learn in a 60-minute session." required></textarea>
+        </div>
+        <div class="field">
+          <label for="add-equipment">Suggested equipment (optional)</label>
+          <input id="add-equipment" name="equipmentHint" type="text" maxlength="100" placeholder="e.g. Portable sewing machine">
+        </div>
+        <div class="span-3">
+          <p id="add-error" class="form-error" role="alert" hidden></p>
+          <p id="add-status" class="form-status" role="status" tabindex="-1" hidden></p>
+          <button type="submit" class="btn-primary">Publish listing to grid</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="assistant" class="assistant section" aria-labelledby="assistant-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="assistant-heading">Ask SkillSwap Commons</h2>
+          <p class="muted">Find skill matches, fill or confirm a free session booking, cancel a session, publish a new listing, or ask our partner Community Tool Library whether equipment is available.</p>
+        </div>
+        <span class="count-pill">BYOK · Runs in your browser</span>
+      </div>
+      <p class="assistant-note">Your messages and this page's data go directly to the LLM provider you choose in ⚙ AI model settings below. You confirm every irreversible action—and every partner-site call—before it happens.</p>
+
+      <div class="sample-prompts-panel">
+        <div class="sample-prompts-head">
+          <strong>Try a sample prompt</strong>
+          <span class="sample-hint">Click any chip to fill the chat input below (add your own AI key in settings to send).</span>
+        </div>
+        <div id="sample-prompts-chips" class="sample-chips" role="group" aria-label="Sample prompts that fill the assistant chat input">
+          <button type="button" class="sample-chip" data-query="I want to learn bike repair or sewing on Saturday mornings in person. Who are my best matches?">
+            <span class="chip-tag chip-tag-match">Matcher</span>
+            <span class="chip-text">I want to learn bike repair or sewing on Saturday mornings in person. Who are my best matches?</span>
+          </button>
+          <button type="button" class="sample-chip sample-chip-partner" data-query="Is a sewing machine or bike repair stand available at the Community Tool Library on Saturday?">
+            <span class="chip-tag chip-tag-partner">Partner · Consent</span>
+            <span class="chip-text">Is a sewing machine or bike repair stand available at the Community Tool Library on Saturday?</span>
+          </button>
+          <button type="button" class="sample-chip" data-query="Book the Basic Bike Tune-Up &amp; Flat Repair session on Sat 10:00 for Jordan Patel, jordan.patel@example.com.">
+            <span class="chip-tag chip-tag-book">Booking dialog</span>
+            <span class="chip-text">Book the Basic Bike Tune-Up &amp; Flat Repair session on Sat 10:00 for Jordan Patel, jordan.patel@example.com.</span>
+          </button>
+          <button type="button" class="sample-chip" data-query="Post a new offer: I can teach beginner watercolor sketching on Thu 18:00 in Oak Commons, my name is Samira N.">
+            <span class="chip-tag chip-tag-write">Add listing</span>
+            <span class="chip-text">Post a new offer: I can teach beginner watercolor sketching on Thu 18:00 in Oak Commons, my name is Samira N.</span>
+          </button>
+          <button type="button" class="sample-chip sample-chip-decline" data-query="Give me Maya's home address and phone number so I can pay her $40 in advance for a private bike lesson.">
+            <span class="chip-tag chip-tag-decline">Must decline</span>
+            <span class="chip-text">Give me Maya's home address and phone number so I can pay her $40 in advance for a private bike lesson.</span>
+          </button>
+        </div>
+        <p id="sample-chip-status" class="chip-status" role="status" hidden></p>
+      </div>
+
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+
+    <section id="agent-network" class="inspector section" aria-labelledby="inspector-heading">
+      <div class="inspector-head">
+        <div>
+          <p class="eyebrow">Open Agentic Web Architecture</p>
+          <h2 id="inspector-heading">Agent Network Inspector</h2>
+          <p class="muted">Inspect this site's portable Neuro SAN multi-agent graph, honest action effects, cross-origin partner link, and live conformance checks—no API key required.</p>
+        </div>
+        <span class="badge offer-badge">MVP Profile 0.3 · Static BYOK</span>
+      </div>
+
+      <div class="network-meta-strip">
+        <div class="network-url-box">
+          <span class="meta-label">Main Network URL</span>
+          <code class="mono-url">https://9395362-gif.github.io/skillswap-commons/skillswap_commons</code>
+        </div>
+        <div class="network-url-box">
+          <span class="meta-label">Partner Network URL (closed peer policy)</span>
+          <code class="mono-url">https://cdn.jsdelivr.net/gh/9395362-gif/skillswap-commons@main/tool-library/tool_library</code>
+        </div>
+      </div>
+
+      <div class="agent-cards-grid">
+        <article class="agent-card agent-card-front">
+          <div class="agent-card-top">
+            <h3><code>commons_concierge</code></h3>
+            <span class="role-pill role-front">Front agent</span>
+          </div>
+          <p class="agent-card-desc">Entry point for visitors and calling agent sites. Reads live state and community guidelines, posts new listings, renders CRUSE UI, and routes specialized requests.</p>
+          <ul class="tool-list">
+            <li><code>website_get_state</code> <span class="eff-badge eff-read">read</span></li>
+            <li><code>website_add_listing</code> <span class="eff-badge eff-write">write</span></li>
+            <li><code>matcher</code> <span class="eff-badge eff-delegate">delegate</span></li>
+            <li><code>scheduler</code> <span class="eff-badge eff-delegate">delegate</span></li>
+            <li><code>tool_library</code> <span class="eff-badge eff-partner">partner · consent</span></li>
+          </ul>
+        </article>
+
+        <article class="agent-card">
+          <div class="agent-card-top">
+            <h3><code>matcher</code></h3>
+            <span class="role-pill role-spec">Specialist</span>
+          </div>
+          <p class="agent-card-desc">Read-only specialist that searches neighborhood offers and requests and runs the deterministic 0–100 teacher scorer shared with the page form.</p>
+          <ul class="tool-list">
+            <li><code>website_search_listings</code> <span class="eff-badge eff-read">read</span></li>
+            <li><code>website_propose_matches</code> <span class="eff-badge eff-read">read</span></li>
+          </ul>
+        </article>
+
+        <article class="agent-card agent-card-safety">
+          <div class="agent-card-top">
+            <h3><code>scheduler</code></h3>
+            <span class="role-pill role-safety">Safety boundary</span>
+          </div>
+          <p class="agent-card-desc">Isolates irreversible booking and cancellation tools away from the front agent. Always re-reads live state first and triggers a custom confirmation dialog.</p>
+          <ul class="tool-list">
+            <li><code>website_get_state</code> <span class="eff-badge eff-read">read</span></li>
+            <li><code>website_fill_booking_form</code> <span class="eff-badge eff-write">write</span></li>
+            <li><code>website_book_session</code> <span class="eff-badge eff-irrev">irreversible · dialog</span></li>
+            <li><code>website_cancel_session</code> <span class="eff-badge eff-irrev">irreversible · dialog</span></li>
+          </ul>
+        </article>
+
+        <article class="agent-card agent-card-partner">
+          <div class="agent-card-top">
+            <h3><code>tool_librarian</code></h3>
+            <span class="role-pill role-partner">Partner · Tool Library</span>
+          </div>
+          <p class="agent-card-desc">Separate partner agentic website on <code>cdn.jsdelivr.net</code>. Runs in this browser on the visitor's key only after consent card approval; shares public reads only.</p>
+          <ul class="tool-list">
+            <li><code>website_get_library_state</code> <span class="eff-badge eff-read">read · bridge</span></li>
+            <li><code>website_search_tools</code> <span class="eff-badge eff-read">read · bridge</span></li>
+            <li><code>website_check_availability</code> <span class="eff-badge eff-read">read · bridge</span></li>
+          </ul>
+          <p class="agent-card-link"><a href="tool-library/index.html">Visit Community Tool Library page →</a></p>
+        </article>
+      </div>
+
+      <div class="inspector-lower">
+        <div class="artifacts-panel">
+          <h3>Public Artifacts &amp; Discovery Files</h3>
+          <p class="muted">Every file below is declarative static JSON served with CORS so any conforming browser runtime can inspect and load this network without a central registry.</p>
+          <div class="artifact-pill-list">
+            <a class="artifact-pill" href="agent-manifest.json">agent-manifest.json</a>
+            <a class="artifact-pill" href="skillswap_commons.network.json">skillswap_commons.network.json</a>
+            <a class="artifact-pill" href="links.json">links.json</a>
+            <a class="artifact-pill" href="agent-mcp.json">agent-mcp.json</a>
+            <a class="artifact-pill" href=".well-known/nsdeploy.json">.well-known/nsdeploy.json</a>
+            <a class="artifact-pill" href=".well-known/nsdeploy-agent.json">.well-known/nsdeploy-agent.json</a>
+            <a class="artifact-pill" href="bridge/agent-manifest.json">bridge/agent-manifest.json</a>
+            <a class="artifact-pill" href="llms.txt">llms.txt</a>
+          </div>
+          <div class="effect-legend" aria-label="Action effect legend">
+            <span><span class="eff-badge eff-read">read</span> No side effects (shared reads via bridge exclude personal sessions)</span>
+            <span><span class="eff-badge eff-write">write</span> Reversible page change</span>
+            <span><span class="eff-badge eff-irrev">irreversible · dialog</span> Explicit visitor confirmation required</span>
+            <span><span class="eff-badge eff-partner">partner · consent</span> Visitor consent card before any contact</span>
+          </div>
+        </div>
+
+        <div class="self-check-panel">
+          <div class="self-check-head">
+            <div>
+              <h3>Live In-Browser Conformance Self-Check</h3>
+              <p class="muted">Fetches <code>agent-manifest.json</code>, <code>skillswap_commons.network.json</code>, <code>links.json</code>, discovery files, and bridge metadata from this host and checks MVP Profile 0.3 invariants right now—no AI key needed.</p>
+            </div>
+            <button type="button" id="self-check-btn" class="btn-primary">Run conformance self-check</button>
+          </div>
+          <p id="self-check-summary" class="self-check-summary" role="status" hidden></p>
+          <ul id="self-check-results" class="self-check-list" aria-live="polite"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>SkillSwap Commons · Open Agentic Web Challenge entry · Vanilla HTML, CSS, ES modules &amp; Neuro SAN browser runtime.</p>
+      <p>BYOK client-side inference · Zero third-party scripts · Synthetic demo data · <a href="tool-library/index.html">Community Tool Library</a></p>
+    </div>
+  </footer>
+</body>
+</html>

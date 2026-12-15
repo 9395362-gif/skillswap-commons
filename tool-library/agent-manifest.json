@@ -1,0 +1,79 @@
+{
+  "brand": "Community Tool Library Assistant",
+  "networks": [
+    {
+      "name": "tool_library",
+      "front_man": "tool_librarian",
+      "hocon": "./tool_library.network.json",
+      "description": "Search the Community Tool Library catalog, check day-by-day tool availability, and read borrowing hours and pickup rules.",
+      "tags": [
+        "agentified-website",
+        "tool-library",
+        "community"
+      ],
+      "sample_queries": [
+        "What tools can I borrow for a bike repair or sewing session?",
+        "Is the Heavy-Duty Portable Sewing Machine available on Saturday or Sunday?",
+        "Which tools are free on Thursday for a spreadsheet workshop?",
+        "Can you reserve the bike repair stand for me and take my card for a deposit?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and shared public read actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "tool_library",
+    "front_man": "tool_librarian",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1b5e4a"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "tool_library",
+        "front_man": "tool_librarian",
+        "aliases": [
+          "tool_library",
+          "tool_librarian"
+        ],
+        "url": "tool_library"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_library_state",
+      "search_tools",
+      "check_availability"
+    ]
+  }
+}
